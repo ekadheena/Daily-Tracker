@@ -1,0 +1,42 @@
+[
+ {
+  "doctype": "Area",
+  "name": "Entertainment",
+  "area_name": "Entertainment",
+  "icon": "🎭",
+  "color": "#e17055",
+  "active": 1,
+  "display_order": 1,
+  "description": "Movies, series and books"
+ },
+ {
+  "doctype": "Area",
+  "name": "Learning",
+  "area_name": "Learning",
+  "icon": "🧠",
+  "color": "#6c5ce7",
+  "active": 1,
+  "display_order": 2,
+  "description": "Technical skills and frameworks"
+ },
+ {
+  "doctype": "Area",
+  "name": "Income",
+  "area_name": "Income",
+  "icon": "💰",
+  "color": "#00b894",
+  "active": 1,
+  "display_order": 3,
+  "description": "Work and income-generating tasks"
+ },
+ {
+  "doctype": "Area",
+  "name": "Podcasts/Videos",
+  "area_name": "Podcasts/Videos",
+  "icon": "🎙",
+  "color": "#e84393",
+  "active": 1,
+  "display_order": 4,
+  "description": "Tech, communication and general knowledge content"
+ }
+]

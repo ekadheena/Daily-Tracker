@@ -1,0 +1,19 @@
+{
+ "content": "Daily Notes",
+ "creation": "2026-06-28 00:00:00.000000",
+ "doctype": "Page",
+ "icon": "octicon octicon-note",
+ "idx": 0,
+ "modified": "2026-06-28 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Daily Tracker",
+ "name": "daily-notes",
+ "owner": "Administrator",
+ "page_name": "daily-notes",
+ "roles": [
+  { "role": "System Manager" },
+  { "role": "All" }
+ ],
+ "system_page": 0,
+ "title": "My Notes"
+}

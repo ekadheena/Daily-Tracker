@@ -1,0 +1,23 @@
+{
+ "content": "Decision Engine",
+ "creation": "2026-06-26 00:00:00.000000",
+ "doctype": "Page",
+ "icon": "octicon octicon-broadcast",
+ "idx": 0,
+ "modified": "2026-06-26 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Daily Tracker",
+ "name": "decision-engine",
+ "owner": "Administrator",
+ "page_name": "decision-engine",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "All"
+  }
+ ],
+ "system_page": 0,
+ "title": "Decision Engine"
+}

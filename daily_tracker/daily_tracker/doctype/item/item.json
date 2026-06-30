@@ -1,0 +1,234 @@
+{
+ "actions": [],
+ "autoname": "hash",
+ "creation": "2026-06-26 00:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "title",
+  "bucket",
+  "is_archived",
+  "col_break_top",
+  "progress_status",
+  "reset_strategy",
+  "section_series",
+  "is_series",
+  "col_break_series",
+  "total_episodes",
+  "current_episode",
+  "last_watched_date",
+  "section_details",
+  "description",
+  "url",
+  "thumbnail",
+  "col_break_details",
+  "duration",
+  "difficulty",
+  "weight",
+  "priority",
+  "section_meta",
+  "favorite",
+  "tags",
+  "notes",
+  "progress_updated_on"
+ ],
+ "fields": [
+  {
+   "bold": 1,
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Title",
+   "reqd": 1
+  },
+  {
+   "fieldname": "bucket",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Bucket",
+   "options": "Bucket",
+   "reqd": 1
+  },
+  {
+   "fieldname": "is_archived",
+   "fieldtype": "Check",
+   "label": "Archived",
+   "default": 0
+  },
+  {
+   "fieldname": "col_break_top",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "progress_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Progress",
+   "options": "Pending\nIn Progress\nCompleted\nSkipped",
+   "default": "Pending"
+  },
+  {
+   "fieldname": "reset_strategy",
+   "fieldtype": "Select",
+   "label": "Reset Strategy",
+   "options": "Never Reset\nWeekly Carry Forward\nMonthly Carry Forward\nRepeat Forever",
+   "default": "Never Reset",
+   "description": "Controls when a Completed item becomes eligible again"
+  },
+  {
+   "fieldname": "section_series",
+   "fieldtype": "Section Break",
+   "label": "Series / Ongoing"
+  },
+  {
+   "fieldname": "is_series",
+   "fieldtype": "Check",
+   "label": "Is Series / Ongoing",
+   "default": 0
+  },
+  {
+   "fieldname": "col_break_series",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.is_series == 1",
+   "fieldname": "total_episodes",
+   "fieldtype": "Int",
+   "label": "Total Episodes",
+   "description": "0 means unlimited / ongoing"
+  },
+  {
+   "depends_on": "eval:doc.is_series == 1",
+   "fieldname": "current_episode",
+   "fieldtype": "Int",
+   "label": "Current Episode",
+   "read_only": 1,
+   "default": 0
+  },
+  {
+   "depends_on": "eval:doc.is_series == 1",
+   "fieldname": "last_watched_date",
+   "fieldtype": "Date",
+   "label": "Last Watched",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_details",
+   "fieldtype": "Section Break",
+   "label": "Details"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "url",
+   "fieldtype": "Data",
+   "label": "URL",
+   "options": "URL"
+  },
+  {
+   "fieldname": "thumbnail",
+   "fieldtype": "Attach Image",
+   "label": "Thumbnail"
+  },
+  {
+   "fieldname": "col_break_details",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "duration",
+   "fieldtype": "Data",
+   "label": "Duration",
+   "description": "e.g. 2h, 45min, 3 seasons"
+  },
+  {
+   "fieldname": "difficulty",
+   "fieldtype": "Select",
+   "label": "Difficulty",
+   "options": "\nEasy\nMedium\nHard"
+  },
+  {
+   "fieldname": "weight",
+   "fieldtype": "Int",
+   "label": "Weight",
+   "default": 1,
+   "description": "Higher = more likely to be picked"
+  },
+  {
+   "fieldname": "priority",
+   "fieldtype": "Select",
+   "label": "Priority",
+   "options": "\nLow\nMedium\nHigh"
+  },
+  {
+   "fieldname": "section_meta",
+   "fieldtype": "Section Break",
+   "label": "Tags & Notes"
+  },
+  {
+   "fieldname": "favorite",
+   "fieldtype": "Check",
+   "label": "Favorite",
+   "default": 0
+  },
+  {
+   "fieldname": "tags",
+   "fieldtype": "Data",
+   "label": "Tags",
+   "description": "Comma-separated tags"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Text",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "progress_updated_on",
+   "fieldtype": "Date",
+   "label": "Progress Updated On",
+   "read_only": 1,
+   "hidden": 1
+  }
+ ],
+ "links": [],
+ "modified": "2026-06-26 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Daily Tracker",
+ "name": "Item",
+ "naming_rule": "Random",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "title",
+ "sort_order": "ASC",
+ "states": [],
+ "title_field": "title",
+ "track_changes": 0
+}

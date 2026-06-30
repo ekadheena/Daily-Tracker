@@ -1,0 +1,23 @@
+/*
+ * Decision Engine — global desk overrides
+ * Loaded on every desk page via app_include_css
+ */
+
+/* Smooth scrollbar on the main content area */
+.page-content-wrapper {
+	scrollbar-width: thin;
+	scrollbar-color: rgba(124, 106, 255, 0.35) transparent;
+}
+
+/* Navigation sidebar link for the engine page */
+.standard-sidebar-item[data-label="Decision Engine"] .sidebar-item-icon {
+	color: #7c6aff;
+}
+
+/* Code block inside dialogs (CSV preview) */
+.frappe-dialog code {
+	background: rgba(124, 106, 255, 0.1);
+	border-radius: 4px;
+	padding: 2px 6px;
+	font-size: 12px;
+}

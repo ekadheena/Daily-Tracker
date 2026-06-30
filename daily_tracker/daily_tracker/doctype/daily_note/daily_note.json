@@ -1,0 +1,58 @@
+{
+ "autoname": "hash",
+ "doctype": "DocType",
+ "module": "Daily Tracker",
+ "name": "Daily Note",
+ "naming_rule": "Random",
+ "title_field": "title",
+ "sort_field": "note_date",
+ "sort_order": "DESC",
+ "track_changes": 0,
+ "fields": [
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "label": "Title",
+   "reqd": 1,
+   "bold": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "category",
+   "fieldtype": "Select",
+   "label": "Category",
+   "options": "General\nStudy\nMovie Review\nSeries Review\nBook Review",
+   "default": "General",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "note_date",
+   "fieldtype": "Date",
+   "label": "Date",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "tags",
+   "fieldtype": "Data",
+   "label": "Tags",
+   "description": "Comma-separated tags"
+  },
+  {
+   "fieldname": "content",
+   "fieldtype": "Text",
+   "label": "Content"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1, "write": 1, "create": 1, "delete": 1, "export": 1
+  },
+  {
+   "role": "All",
+   "read": 1, "write": 1, "create": 1, "delete": 1
+  }
+ ]
+}

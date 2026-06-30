@@ -1,0 +1,134 @@
+[
+ {
+  "doctype": "Bucket",
+  "name": "bucket-movies",
+  "bucket_name": "Movies",
+  "area": "Entertainment",
+  "icon": "🎬",
+  "color": "#e17055",
+  "mode": "Daily",
+  "active": 1,
+  "display_order": 1
+ },
+ {
+  "doctype": "Bucket",
+  "name": "bucket-series",
+  "bucket_name": "Series",
+  "area": "Entertainment",
+  "icon": "📺",
+  "color": "#d63031",
+  "mode": "Daily",
+  "active": 1,
+  "display_order": 2
+ },
+ {
+  "doctype": "Bucket",
+  "name": "bucket-books",
+  "bucket_name": "Books",
+  "area": "Entertainment",
+  "icon": "📚",
+  "color": "#a29bfe",
+  "mode": "Daily",
+  "active": 1,
+  "display_order": 3
+ },
+ {
+  "doctype": "Bucket",
+  "name": "bucket-erpnext",
+  "bucket_name": "ERPNext",
+  "area": "Learning",
+  "icon": "📊",
+  "color": "#6c5ce7",
+  "mode": "Daily",
+  "active": 1,
+  "display_order": 1
+ },
+ {
+  "doctype": "Bucket",
+  "name": "bucket-frappe",
+  "bucket_name": "Frappe",
+  "area": "Learning",
+  "icon": "🐍",
+  "color": "#0984e3",
+  "mode": "Daily",
+  "active": 1,
+  "display_order": 2
+ },
+ {
+  "doctype": "Bucket",
+  "name": "bucket-coding",
+  "bucket_name": "Coding",
+  "area": "Learning",
+  "icon": "💻",
+  "color": "#55efc4",
+  "mode": "Daily",
+  "active": 1,
+  "display_order": 3
+ },
+ {
+  "doctype": "Bucket",
+  "name": "bucket-tuition-website",
+  "bucket_name": "Tuition Website",
+  "area": "Income",
+  "icon": "🌐",
+  "color": "#00b894",
+  "mode": "Daily",
+  "active": 1,
+  "display_order": 1
+ },
+ {
+  "doctype": "Bucket",
+  "name": "bucket-video-editing",
+  "bucket_name": "Editing",
+  "area": "Income",
+  "icon": "🎞",
+  "color": "#fdcb6e",
+  "mode": "Daily",
+  "active": 1,
+  "display_order": 2
+ },
+ {
+  "doctype": "Bucket",
+  "name": "bucket-animation",
+  "bucket_name": "Animation",
+  "area": "Income",
+  "icon": "✨",
+  "color": "#a29bfe",
+  "mode": "Daily",
+  "active": 1,
+  "display_order": 3
+ },
+ {
+  "doctype": "Bucket",
+  "name": "bucket-tech",
+  "bucket_name": "Tech",
+  "area": "Podcasts/Videos",
+  "icon": "💡",
+  "color": "#0984e3",
+  "mode": "Daily",
+  "active": 1,
+  "display_order": 1
+ },
+ {
+  "doctype": "Bucket",
+  "name": "bucket-communication",
+  "bucket_name": "Communication",
+  "area": "Podcasts/Videos",
+  "icon": "🗣",
+  "color": "#74b9ff",
+  "mode": "Daily",
+  "active": 1,
+  "display_order": 2
+ },
+ {
+  "doctype": "Bucket",
+  "name": "bucket-gk",
+  "bucket_name": "General",
+  "area": "Podcasts/Videos",
+  "icon": "🌐",
+  "color": "#fd79a8",
+  "mode": "Daily",
+  "active": 1,
+  "display_order": 3
+ }
+]
